@@ -1,0 +1,15 @@
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/bin/Debug/net10.0/Core.Application.deps.json
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/bin/Debug/net10.0/Core.Application.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/bin/Debug/net10.0/Core.Application.pdb
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/bin/Debug/net10.0/Core.Domain.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/bin/Debug/net10.0/Core.Domain.pdb
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.csproj.AssemblyReference.cache
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.AssemblyInfoInputs.cache
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.AssemblyInfo.cs
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.csproj.CoreCompileInputs.cache
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.App.01B2A2D7.Up2Date
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/refint/Core.Application.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/Core.Application.pdb
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/obj/Debug/net10.0/ref/Core.Application.dll

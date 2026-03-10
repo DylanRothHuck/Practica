@@ -1,0 +1,11 @@
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/bin/Debug/net10.0/Core.Domain.deps.json
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/bin/Debug/net10.0/Core.Domain.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/bin/Debug/net10.0/Core.Domain.pdb
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/Core.Domain.AssemblyInfoInputs.cache
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/Core.Domain.AssemblyInfo.cs
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/Core.Domain.csproj.CoreCompileInputs.cache
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/Core.Domain.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/refint/Core.Domain.dll
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/Core.Domain.pdb
+/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/obj/Debug/net10.0/ref/Core.Domain.dll
