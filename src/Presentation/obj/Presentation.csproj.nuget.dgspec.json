@@ -1538,6 +1538,9 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
+              "/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/Core.Application.csproj": {
+                "projectPath": "/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/Core.Application.csproj"
+              },
               "/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/Core.Domain.csproj": {
                 "projectPath": "/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/Core.Domain.csproj"
               }

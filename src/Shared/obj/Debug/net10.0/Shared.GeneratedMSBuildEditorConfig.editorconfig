@@ -22,6 +22,14 @@ build_property._RazorSourceGeneratorDebug =
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
+[/home/ddrh/Proyects/dotnet/Practica/src/Shared/Pages/CatFact.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0RmFjdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/ddrh/Proyects/dotnet/Practica/src/Shared/Pages/CatGif.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0R2lmLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
 [/home/ddrh/Proyects/dotnet/Practica/src/Shared/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 

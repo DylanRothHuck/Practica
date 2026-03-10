@@ -337,6 +337,19 @@
           }
         }
       },
+      "Core.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Core.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Core.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Core.Application.dll": {}
+        }
+      },
       "Core.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -872,6 +885,11 @@
         "microsoft.jsinterop.nuspec"
       ]
     },
+    "Core.Application/1.0.0": {
+      "type": "project",
+      "path": "../Core.Application/Core.Application.csproj",
+      "msbuildProject": "../Core.Application/Core.Application.csproj"
+    },
     "Core.Domain/1.0.0": {
       "type": "project",
       "path": "../Core.Domain/Core.Domain.csproj",
@@ -880,6 +898,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Core.Application >= 1.0.0",
       "Core.Domain >= 1.0.0",
       "Microsoft.AspNetCore.Components.Web >= 10.0.3"
     ]
@@ -910,6 +929,9 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
+            "/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/Core.Application.csproj": {
+              "projectPath": "/home/ddrh/Proyects/dotnet/Practica/src/Core.Application/Core.Application.csproj"
+            },
             "/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/Core.Domain.csproj": {
               "projectPath": "/home/ddrh/Proyects/dotnet/Practica/src/Core.Domain/Core.Domain.csproj"
             }
