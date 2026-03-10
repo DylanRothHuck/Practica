@@ -1,0 +1,41 @@
+@page "/cat-fact"
+@inject ICatService CatService
+
+<div class="container mt-5">
+    <div class="card border-0 shadow-lg text-white bg-dark" style="border-radius: 20px;">
+        <div class="card-body p-5 text-center">
+            <h2 class="display-6 mb-4">🐱 Dato Curioso</h2>
+            
+            @if (_cat == null)
+            {
+                <div class="spinner-border text-light" role="status"></div>
+            }
+            else
+            {
+                <figure>
+                    <blockquote class="blockquote">
+                        <p class="fs-3">"@_cat.Fact"</p>
+                    </blockquote>
+                </figure>
+            }
+
+            <div class="mt-4">
+                <button class="btn btn-outline-light btn-lg px-4" @onclick="LoadFact" style="border-radius: 30px;">
+                    Ver otro dato
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private Cat? _cat;
+
+    protected override async Task OnInitializedAsync() => await LoadFact();
+
+    private async Task LoadFact()
+    {
+        _cat = null;
+        _cat = await CatService.GetRandomCatDataAsync();
+    }
+}

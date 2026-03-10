@@ -1,0 +1,38 @@
+@page "/cat-gif"
+@inject ICatService CatService
+
+<div class="container mt-5">
+    <div class="card border-0 shadow-lg" style="border-radius: 20px; overflow: hidden;">
+        <div class="card-header bg-primary text-white text-center py-3">
+            <h3 class="mb-0">🎬 Michi del Momento</h3>
+        </div>
+        <div class="card-body p-0 bg-light d-flex justify-content-center align-items-center" style="min-height: 400px;">
+            @if (string.IsNullOrEmpty(_gifUrl))
+            {
+                <div class="spinner-grow text-primary" role="status"></div>
+            }
+            else
+            {
+                <img src="@_gifUrl" class="img-fluid w-100" style="object-fit: cover; max-height: 500px;" alt="Gatito" />
+            }
+        </div>
+        <div class="card-footer text-center py-3">
+            <button class="btn btn-primary px-5" @onclick="LoadGif" style="border-radius: 30px;">
+                ¡Otro GIF!
+            </button>
+        </div>
+    </div>
+</div>
+
+@code {
+    private string? _gifUrl;
+
+    protected override async Task OnInitializedAsync() => await LoadGif();
+
+    private async Task LoadGif()
+    {
+        _gifUrl = null;
+        var cat = await CatService.GetRandomCatDataAsync();
+        _gifUrl = cat?.Url;
+    }
+}
