@@ -14,7 +14,7 @@ public class CatsController : ControllerBase
         _repository = repository;
     }
 
-    // Endpoint: api/cats/fact (Requisito 2.a)
+    // Endpoint: api/cats/fact 
     [HttpGet("fact")]
     public async Task<IActionResult> GetFact()
     {
@@ -22,7 +22,7 @@ public class CatsController : ControllerBase
         return Ok(new { fact = cat.Fact });
     }
 
-    // Endpoint: api/cats/gif (Requisito 2.b)
+    // Endpoint: api/cats/gif
     [HttpGet("gif")]
     public async Task<IActionResult> GetGif()
     {

@@ -1,0 +1,29 @@
+## .NET Core / Visual Studio / JetBrains
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Publish output
+publish/
+[Pp]ublish/
+
+## Archivos de configuración local (pueden contener secretos)
+appsettings.Development.json
+appsettings.Local.json
+
+## Rider / Resharper
+*.DotSettings.user
+_ReSharper.Caches/
+
+## OS generated files
+.DS_Store
+Thumbs.db
